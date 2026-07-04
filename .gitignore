@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & model artifacts
+data/
+*.pt
+*.pth
+*.ckpt
+runs/
+ttt_frames/
+
+# OS
+.DS_Store
+__MACOSX/
